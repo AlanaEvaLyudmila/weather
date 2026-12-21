@@ -9,7 +9,13 @@
 <body>
     <p id="clock"></p>
 
-    <select id="city"></select>
+    <!-- <select id="city"></select>
+
+    <input type="text" id="search"> -->
+
+    <input id="search" list="citiesList" placeholder="Введите город">
+
+    <datalist id="citiesList"></datalist>
 
     <button id="loadWeather">Показать погоду</button>
 
@@ -23,7 +29,9 @@
         <p id="feelsLike"></p>
         <p id="humidity"></p>
         <p id="wind"></p>
-
     </div>
+
+    <h2>Прогноз на 7 дней</h2>
+    <div id="forecast"></div>
 </body>
 </html>
